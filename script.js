@@ -1,3 +1,4 @@
+// Мое изменение для проверки
 const INVERT_PROBABILITY = 0.5
 
 // Track if mouse is being pressed
@@ -23,7 +24,7 @@ const grid = document.getElementById('grid');
     cell.className = 'cell';
 
 if (Math.random() < INVERT_PROBABILITY) {
-   cell.classes.add("black");
+   cell.classList.add("black");
 }
      
     // Handle both click and drag events
